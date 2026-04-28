@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+     <title>Akapaya</title>
+</head>
+<body>
+        <header>
+            
+        </header>
+        <nav>
+            <a href="games.html">ADD GAME</a>
+            <a href="list.html">LIST</a>
+        </nav>
+    <main>
+        <div class="row">
+        <form class="card">
+
+            <h2>ADD GAME IN SCHEDULE</h2>
+
+            <label for="nome">NAME</label>
+            <input id="nome" type="text" name="nome" placeholder="Digite o nome"><br>
+
+            <div class="Imagem">
+            <label for="img">COVER URL</label>
+
+            <div class="Centro">    
+                <img id="preview" src="images/profile.png">
+                <input id="img" type="url" name="Imagem" placeholder="Digite um url da imagem" required>
+               
+            </div>
+            </div>
+
+            <div class="horario">
+            <label class="quebra" for="data">RELEASE DATE</label><br>
+            <input type="date" name="f_data" min="1989-01-03" max="2060-12-01" required><br>
+            </div>
+
+          <div class="generos-tags">
+            <label for="text" id="tag">TAG'S</label>
+          <ul id="listaTags"></ul>
+          <input type="text" id="inputTag" placeholder="Pressione Enter para adicionar">
+          </div>
+
+            <label for="tipo">GENRES</label>
+            <select name="tipo" id="tipo">
+                <option value="">Selecione</option>
+                <option value="Aventura">Aventura</option>
+                <option value="Horror">Horror</option>
+                <option value="RPG">RPG</option>
+                <option value="Ação">Ação</option>
+            </select><br>
+        
+            <div class="Mae">
+            <div class="Estrela">
+            <label for="jogo">HYPE</label>
+            <ul class="avaliacao">
+                <li class="star-icon" data-avaliacao="1"></li>
+                <li class="star-icon" data-avaliacao ="2"></li>
+                <li class="star-icon" data-avaliacao ="3"></li>
+                <li class="star-icon" data-avaliacao = "4"></li>
+                <li class="star-icon" data-avaliacao = "5"></li>
+            </ul>
+            </div>
+
+            <div class="formulario">
+            <label for="Baixar">PLATAFORM</label>
+            <select name="escolha" id="escolha">
+                <option value="">Selecione</option>
+                <option value="Steam">Steam</option>
+                <option value="EpicGames">Epic Games Store</option>
+                <option value="GOGcom">GOG.com</option>
+            </select><br>
+            </div>
+            </div>
+
+            <label for="Texto">DESCRIPTION/EXTRA</label>
+            <textarea name="Texto" id="Texto"></textarea>
+
+
+            <button type="submit">ADD GAME</button>
+        </form>
+        </div>
+
+
+<script src="ui.js"></script> 
+<script type="module" src="addGame.js"></script>
+<script type="module" src="databaseService.js"></script>
+<script type="module" src="firebaseConfig.js"></script>
+
+    </main>
+
+</body>
+</html>

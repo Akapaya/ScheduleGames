@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Jogos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cabeca">
+<nav>
+    <a href="games.html">ADD GAME</a>
+    <a href="index.html">HOME</a>
+</nav>
+</header>
+
+<main>
+
+    <div id="Titulo">
+
+    <h1>List of games scheduleds</h1>
+
+    <div>
+
+
+<section id="filtros">
+    <h3>Filters:</h3>
+
+    <div class="filtro">
+        <label>genres</label>
+        <select id="filtro-genero">
+            <option value="">Todos</option>
+            <option value="Horror">Horror</option>
+            <option value="RPG">RPG</option>
+            <option value="Aventura">Aventura</option>
+            <option value="Ação">Ação</option>
+        </select>
+    </div>
+
+    <div class="filtro">
+        <label>platform</label>
+        <select id="filtro-plataforma">
+            <option value="">Todas</option>
+            <option value="Steam">Steam</option>
+            <option value="EpicGames">Epic Games Store</option> 
+            <option value="GOGcom">GOG.com</option>
+            <option value="Nuuvem">Nuuvem</option>
+        </select>
+    </div>
+
+    <div class="filtro">
+        <label>hype stars</label>
+        <select id="filtro-hype">
+            <option value="">Todos</option>
+            <option value="0">0 (Sem Hype)</option> <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+        </select>
+    </div>
+
+ <div class="filtro">
+    <label>already released</label>
+    <select id="filtro-lancado">
+        <option value="">Todos</option>
+        <option value="true">Sim</option>
+        <option value="false">Não</option>
+    </select>
+</div>
+
+<div class="filtro">
+    <label>Released Between:</label>
+    <div class="data-range">
+        <input type="date" id="data-inicio" placeholder="De">
+        <span> até </span>
+        <input type="date" id="data-fim" placeholder="Até">
+    </div>
+</div>
+
+
+</section>
+
+    <section id="lista-jogos"></section>
+
+   <dialog id="modal">
+      <div class="modal-content">
+        <button id="fechar">X</button>
+        <h2 id="modal-titulo"></h2> 
+        <img id="modal-imagem" src="" alt="Capa do jogo" style="width:100%; max-height:300px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
+        <div id="modal-stars" class="stars-overlay"></div> <img id="modal-imagem" src="" alt="Capa do jogo" style="width:100%; max-height:300px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
+    </div>
+        <p><strong>Gênero:</strong> <span id="modal-genero"></span></p>
+        <p><strong>Tags:</strong>  <span id="modal-tags"></span> </p>
+        <p><strong>Plataforma:</strong> <span id="modal-plataforma"></span></p>
+        <hr>
+        <p id="modal-descricao">Lorem ipsum...</p>
+        </div>
+  </dialog>
+
+
+<script src="ui.js"></script>
+<script type="module" src="scriptList.js"></script>
+<script type="module" src="databaseService.js"></script>
+<script type="module" src="firebaseConfig.js"></script>
+</main>
+
+</body>
+</html>

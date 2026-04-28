@@ -1,0 +1,743 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(img/Canal/a_upscayl_4x_realesrgan-x4plus.png);
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    width: 100%;  
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    padding: 20px;
+    padding-top: 80px; 
+    overflow-x: hidden;
+}
+
+.tag-item {
+    background-color: #d1d1d1; 
+    color: #000;
+    padding: 5px 10px;
+    border-radius: 5px; 
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    list-style: none;
+}
+
+.tag-item button {
+    background: transparent !important;
+    border: none !important;
+    color: rgba(255, 255, 255, 0.7) !important; 
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    width: auto !important;  
+    height: auto !important;
+}
+
+.tag-item button:hover {
+    color: #ff0000;
+}
+.star-mini {
+    color: #ffe500;
+    font-size: 14px;
+}
+
+.star-mini.off {
+    color: #444;
+}
+
+.stars-overlay {
+    position: relative;
+    top: 177px;
+    left: 60%;
+    background: rgba(0, 0, 0, 0.7); 
+    padding: 4px 8px;
+    border-radius: 15px;
+    display: flex;
+    gap: 2px;
+    z-index: 5;
+    pointer-events: none; 
+}
+
+.card-info h3 {
+    color: #ffe500;
+    text-transform: lowercase;
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.card-info p {
+    color: #ffe500;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(75, 75, 75, 0.685);
+    padding: 12px;
+    display: flex;
+    justify-content: center; 
+    gap: 15px;
+    z-index: 1000;
+}
+nav a{
+    text-decoration: none;
+    padding: 10px;
+    color: black;
+    background-color: #ffe500;
+    font-size: 12px;
+    border-radius: 5px;
+    position: relative;
+    right: 30%;
+}
+    #modal-stars{
+        position: relative;
+        top: -37px;
+    }
+
+#filtros{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 2px;
+    position: relative;
+    left: 25%;
+    background: rgba(0, 0, 0, 0.6);
+    color: #ffdb58;
+    width: 50%;
+    align-items: flex-end; 
+}
+
+.row button{
+    background-color: #ffe500;
+    position: relative;
+    left: 10%;
+    width: 70%;
+}
+
+.row {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    min-height: 100vh;       
+    width: 90%;
+}
+.card label {
+    display: block;
+    color: #ffe500;
+    font-size: 11px; 
+    margin-bottom: 4px !important;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 800; 
+    text-transform: uppercase; 
+    letter-spacing: 0px !important;
+}
+#Titulo{
+    margin-bottom: 20px;
+}
+
+#filtros h3 {
+    font-size: 13px;
+    color: #ffe500;
+    margin-bottom: 5px;
+}
+
+.card h2{
+    text-align: center;
+    font-size: 18px !important;
+    margin-bottom: 15px !important;
+    letter-spacing: 2px; 
+    color: #ffe500;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+    font-weight: 890;
+    text-transform: uppercase;
+}
+
+#Titulo h1 {
+    text-align: center;
+    font-size: 25px; 
+    letter-spacing: -1px; 
+    color: #ffe500;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;   
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.filtro{
+    display: flex;
+    flex-direction: column;
+    width: 130px; 
+    font-size: 12px; 
+    border-color: black;
+}
+
+.filtro label {
+    color: #ffe500;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+
+.filtro select{
+    padding: 5px;
+    font-size: 12px;
+}
+
+.data-range {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.data-range input{
+    width: 80px; 
+    font-size: 11px;
+    padding: 4px;
+}
+
+.filtro select, .data-range input {
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #000;
+    border-radius: 4px;
+}
+
+input, textarea, select {
+    padding: 8px !important;
+    font-size: 13px !important;
+    margin-bottom: 10px !important;
+    border-radius: 5px !important;
+    width: 100% !important;
+}
+
+.data-range span {
+    color: white; 
+    font-size: 12px; 
+}
+
+#Caixa {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+}
+
+.Centro img{
+ position: relative;
+ left: -2px;
+}
+
+#filtros h3{
+    font-size: 12px; 
+    margin-right: 10px;
+    white-space: nowrap;
+}
+
+.row form{
+    position: relative;
+    left: 10%;
+}
+
+#Caixa form {
+    width: 100%;
+    max-width: 500px;
+    background: #f4f4f4;
+    background-color: #000;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+.formulario {
+    width: 100%;
+    max-width: 320px; 
+    margin: 0 auto;
+    left: 0 !important; 
+}
+
+.formulario h2 {
+    color: #ffe500;
+    text-align: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    font-size: 22px;
+}
+
+.formulario label {
+    display: block;
+    color: #ffe500;
+    font-size: 14px; 
+    margin-bottom: 8px;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 800; 
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+}
+
+.formulario button {
+    margin-top: 10px;
+    width: auto;
+    padding: 10px 30px;
+    background-color: #ffe500;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #d1d1d1; 
+    font-size: 14px;
+}
+
+input, textarea, select{
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button{
+    width: 100%;
+    height: 45px;
+    border-radius: 8px;
+}
+
+#Titulo h1{
+    text-align: center;
+    font-size: 22px;
+}
+
+.Mae{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-detalhes{
+    background-color: #ffe500;
+    color: black;
+    border-color: #fffef3;
+}
+
+#lista-jogos {
+    display: flex;
+    flex-wrap: wrap;      
+    width: 100%;          
+    gap: 15px;            
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr); 
+    justify-content: center;
+}
+
+.game-card {
+    width: 100%;
+    max-width: 280px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    position: relative;
+    left: 30%;
+    color: #ffe500;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s;
+    border: 1px solid #333;
+}
+
+.game-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.card-info {
+    padding: 10px;
+}
+
+.game-card:hover{
+    transform: scale(1.05);
+}
+
+.avaliacao {
+    display: flex;
+    gap: 5px;
+}
+
+.star-icon {
+    list-style: none;
+    font-size: 1.5em;
+    cursor: pointer;
+    color: #ccc; 
+}
+
+.star-icon::before {
+    content: "\2605"; 
+}
+
+.star-icon.ativo {
+    color: #ffe500;
+}
+
+.janela-modal{
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(82, 97, 95, 0.63);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.janela-modal.abrir {
+    display: flex !important;
+}
+
+.modal{
+    width: 90%;
+    max-width: 350px;
+    background-color: #f4f4f4;
+    border-radius: 20px;
+    padding: 15px;
+    position: relative;
+}
+
+.modal h1{
+    font-size: 16px;
+}
+
+.modal p{
+    font-size: 13px;
+}
+
+.fechar{
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 0;
+    background-color: red;
+    color: white;
+    font-size: 16px;
+}
+
+.image-container {
+    position: relative;
+}
+
+.badge-hype {
+    position: absolute; 
+    bottom: 10px;         
+    right: 10px;        
+    background: rgba(0, 0, 0, 0.7); 
+    color: #ffdb58;    
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.generos-tags ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 10px 0;
+    list-style: none;
+}
+
+.tag-item {
+    background: #6200ee;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    font-size: 0.9em;
+}
+
+#fechar{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+dialog {
+    margin: auto;
+    border: 2px solid #000; 
+    border-radius: 12px;
+    padding: 15px;
+    background-color: #1a1a1a; 
+    width: 90%;
+    max-width: 300px; 
+}
+
+#modal-titulo {
+    color: #ffe500;
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 0 #000; 
+}
+
+img{
+    display: block;
+    margin: 0 auto;
+}
+
+dialog p, dialog span, dialog strong {
+    color: #ffe500;
+    font-size: 13px;
+    margin-bottom: 5px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.btn-delete {
+    background: transparent;
+    border: none;
+    color: white;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+#Caixa button{
+    display: block;
+    margin: 0 auto;
+    margin-top: 10px;
+}
+
+dialog{
+    overflow-x: hidden;
+}
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+@media (min-width: 1024px){
+
+    body{
+        display: flex;
+        justify-content: center;
+    }
+
+    input, textarea, select {
+    padding: 14px !important;
+    font-size: 13px !important;
+    margin-bottom: 10px !important;
+    border-radius: 5px !important;
+    width: 100% !important;
+}
+
+    .row{
+        max-width: 700px; 
+        width: 100%;
+    }
+
+    .card{
+        padding: 30px;
+    }
+
+    nav{
+        position: absolute;
+        top: 10px;
+        left: 20px;
+    }
+
+   nav a{
+    text-decoration: none;
+    padding: 10px;
+    color: black;
+    background-color: #ffe500;
+    font-size: 15px;
+    border-radius: 5px;
+    position: relative;
+    right: 40%;
+}
+
+    .Centro{
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .Centro input{
+        flex: 1;
+    }
+
+    .Centro img{
+        width: 120px;
+        height: 120px;
+    }
+
+    .Mae{
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .Estrela{
+        width: 50%;
+    }
+
+    .formulario{
+        width: 50%;
+    }
+
+    button{
+        max-width: 300px;
+        margin: 20px auto 0;
+        display: block;
+    }
+
+    .row form{
+    position: relative;
+    right: 10%;
+}
+
+  #filtros{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 2px;
+    position: relative;
+    left: -7%;
+    background: rgba(0, 0, 0, 0.6);
+    color: #ffdb58;
+    width: 50%;
+    align-items: flex-end; 
+}
+
+.row img{
+    position: relative;
+    left: 75px;
+    top: -5px;
+}
+
+    .filtro{
+        min-width: 180px;
+        flex: 1;
+    }
+
+    #filtros h3{
+        font-size: 18px; 
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .data-range{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: nowrap; 
+    }
+
+    .data-range input{
+        width: auto;
+    }
+
+    .data-range span{
+        white-space: nowrap; 
+    }
+
+    #lista-jogos{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 20px;
+        width: 100%;
+    }
+
+    #modal-stars{
+        position: relative;
+        top: -37px;
+    }
+
+.game-card {
+    width: 100%;
+    max-width: 380px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    position: relative;
+    justify-content: center;
+    color: #ffe500;
+    left: 14%;
+    overflow: hidden;
+    transition: transform 0.3s;
+    border: 1px solid #333;
+}
+
+    .row button{
+    background-color: #ffe500;
+    position: relative;
+    left: -6%;
+    width: 70%;
+}
+
+.card h2{
+    text-align: center;
+    font-size: 22px !important;
+    margin-bottom: 15px !important;
+    letter-spacing: 2px; 
+    color: #ffe500;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+    font-weight: 890;
+    text-transform: uppercase;
+}
+
+.card label {
+    display: block;
+    color: #ffe500;
+    font-size: 12px; 
+    margin-bottom: 8px !important;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 800; 
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+}
+
+}
