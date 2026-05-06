@@ -4,22 +4,21 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
     background-image: url(img/Canal/a_upscayl_4x_realesrgan-x4plus.png);
     background-size: cover;
     background-attachment: fixed;
+    background-position: center top; 
     margin: 0;
     width: 100%;  
     min-height: 100vh;
     display: flex;
     flex-direction: column; 
     align-items: center;
-    padding: 20px;
-    padding-top: 80px; 
+    padding-top: 60px;
+    padding-top: 100px; 
     overflow-x: hidden;
 }
-
 .tag-item {
     background-color: #d1d1d1; 
     color: #000;
@@ -138,6 +137,7 @@ nav a{
     justify-content: center; 
     align-items: center;    
     min-height: 100vh;       
+    margin-top: -18%;
     width: 90%;
 }
 .card label {
@@ -198,6 +198,12 @@ nav a{
     font-size: 12px;
 }
 
+.card {
+        width: 95% !important;
+        left: 0 !important; 
+        padding: 20px;
+        margin: 0 auto;
+    }
 
 .filtro select{
     padding: 5px;
@@ -354,28 +360,34 @@ button{
 }
 
 #lista-jogos {
-    display: flex;
-    flex-wrap: wrap;      
-    width: 100%;          
-    gap: 15px;            
-    padding: 20px;
-    display: grid;
-    grid-template-columns: repeat(1, 1fr); 
-    justify-content: center;
-}
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
 
+    #preview {
+    width: 100% !important;
+    max-width: 250px !important; /* Impede que ela cresça demais */
+    height: 150px !important;    /* Altura fixa para não empurrar os campos */
+    object-fit: cover !important; /* Faz a foto "caber" no retângulo sem esticar */
+    border-radius: 8px;
+    margin: 10px auto;
+    display: block;
+    border: 2px solid #ffe500;
+}
+    
 .game-card {
     width: 100%;
     max-width: 280px;
     background: #1a1a1a;
     border-radius: 12px;
-    position: relative;
-    left: 30%;
     color: #ffe500;
     overflow: hidden;
-    position: relative;
+    position: relative; 
     transition: transform 0.3s;
     border: 1px solid #333;
+    margin: 10px auto; 
 }
 
 .game-card img {
@@ -622,6 +634,19 @@ dialog::backdrop {
         justify-content: space-between;
     }
 
+    #preview {
+    width: 100%;
+    max-width: 220px; 
+    position: relative;
+    left: -2%;
+    height: 130px; 
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 15px auto; 
+    border-radius: 10px;
+    border: 2px solid #ffe500;
+    background-color: #111; 
+}
     .Estrela{
         width: 50%;
     }
