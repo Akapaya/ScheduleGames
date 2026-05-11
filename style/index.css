@@ -1,0 +1,76 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-image: url(../img/Canal/a_upscayl_4x_realesrgan-x4plus.png);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center top; 
+    margin: 0;
+    width: 100%;  
+    min-height: 100vh;
+    font-family: url(../fonts/poetsen_one/PoetsenOne-Regular.ttf);
+}
+
+#form-title
+{
+    color: #ffe500;
+}
+
+#form-title-container
+{
+    margin-top: 2vh;
+    width: 100vw;
+    height: 5vh;
+    display: flex;
+    align-content: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+#form-container
+{
+    width: 90vw;
+    height: 75vh;
+    justify-content: center;
+    background-color: #ffe500;
+    margin-left: 5vw;
+    margin-right: 5vw;
+    margin-top: 2vh;
+    margin-bottom: 5vh;
+    display: flex;
+    align-content: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#form-item-left-container
+{
+    background-color: aqua;
+    width: 50%;
+    height: 40%;
+    padding-right: 1%;
+    display: flex;
+    align-content: center;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+#form-item-right-container
+{
+    background-color: rgb(21, 190, 111);
+    width: 50%;
+    height: 40%;
+    padding-left: 1%;
+}
+<!------------->
+

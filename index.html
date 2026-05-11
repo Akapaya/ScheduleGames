@@ -3,25 +3,46 @@
 <head>
     <meta charset="UTF-8">
      <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="style/index.css">
+     <link rel="stylesheet" href="style/classes.css">
      <title>Akapaya</title>
 </head>
 <body>
         <header>
-            
+            <nav class="navigator">
+                <a href="list.html">LIST</a>
+            </nav>
         </header>
-        <nav>
-            <a href="games.html">ADD GAME</a>
-            <a href="list.html">LIST</a>
-        </nav>
-    <main>
-        <div class="row">
+        <main>
+
+        <div id="form-title-container">
+            <h2 id="form-title">ADD GAME IN SCHEDULE</h2>
+        </div>
+        <div id="form-container">
+
+            <div id="form-item-left-container">
+                <div class="form-item-container">
+                    <label class="form-item-title" for="nome">NAME</label>
+                    <input class="form-item" type="text" name="nome" placeholder="Digite o nome"><br>
+                </div>
+                <div class="form-item-container">
+                    <label class="form-item-title" for="nome">NAME</label>
+                    <input class="form-item" type="text" name="nome" placeholder="Digite o nome"><br>
+                </div>
+                <div class="form-item-container">
+                    <label class="form-item-title" for="nome">NAME</label>
+                    <input class="form-item" type="text" name="nome" placeholder="Digite o nome"><br>
+                </div>
+            </div>
+            
+            <div id="form-item-right-container">
+                
+            </div>
+        </div>
         <form class="card">
 
-            <h2>ADD GAME IN SCHEDULE</h2>
 
-            <label for="nome">NAME</label>
-            <input id="nome" type="text" name="nome" placeholder="Digite o nome"><br>
+            
 
             <div class="Imagem">
             <label for="img">COVER URL</label>
@@ -128,13 +149,12 @@
 
             <button type="submit">ADD GAME</button>
         </form>
-        </div>
 
 
 <script src="ui.js"></script> 
-<script type="module" src="addGame.js"></script>
-<script type="module" src="databaseService.js"></script>
-<script type="module" src="firebaseConfig.js"></script>
+<script type="module" src="Javascript/addGame.js"></script>
+<script type="module" src="Javascript/databaseService.js"></script>
+<script type="module" src="Javascript/firebaseConfig.js"></script>
 
     </main>
 
