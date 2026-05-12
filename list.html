@@ -7,6 +7,9 @@
     <link rel="stylesheet" href="style/list.css">
     <link rel="stylesheet" href="style/classes.css">
 </head>
+<style>
+  select {width: 20em;}
+</style>
 <body>
         <header>
             <nav class="navigator">
@@ -23,13 +26,13 @@
             <div id="filters-container">
             <div class="filtro">
         <label>genres</label>
-        <select id="filtro-genero">
+        <select id="filtro-genero" multiple multiselect-hide-x="true">
         </select>
     </div>
 
     <div class="filtro">
         <label>tags</label>
-        <select id="filtro-tags">
+        <select id="filtro-tags" multiple multiselect-hide-x="true">
         </select>
     </div>
 
@@ -155,6 +158,7 @@
 
 <script src="ui.js"></script>
 <script type="module" src="Javascript/Filters.js"></script>
+<script src="Javascript/multiselect-dropdown.js" ></script>
 <script type="module" src="scriptList.js"></script>
 <script type="module" src="databaseService.js"></script>
 <script type="module" src="firebaseConfig.js"></script>
