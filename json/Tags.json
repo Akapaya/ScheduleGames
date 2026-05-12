@@ -1,0 +1,9 @@
+{
+    "Tags":[
+        {"id": 1, "name": "Cute"},
+        {"id": 2, "name": "Hard"},
+        {"id": 3, "name": "Horror"},
+        {"id": 4, "name": "Cozy"},
+        {"id": 5, "name": "Uncommon"}
+    ]   
+}

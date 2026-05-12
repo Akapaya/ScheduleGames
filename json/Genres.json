@@ -1,0 +1,9 @@
+{
+    "Genres":[
+        {"id": 1, "name": "Action"},
+        {"id": 2, "name": "Adventure"},
+        {"id": 3, "name": "Horror"},
+        {"id": 4, "name": "FPS"},
+        {"id": 5, "name": "Platform"}
+    ]   
+}

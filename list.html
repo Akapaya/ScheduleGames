@@ -4,24 +4,77 @@
     <meta charset="UTF-8">
     <title>Lista de Jogos</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style/list.css">
+    <link rel="stylesheet" href="style/classes.css">
 </head>
 <body>
-<header class="cabeca">
-<nav>
-    <a href="games.html">ADD GAME</a>
-    <a href="index.html">HOME</a>
-</nav>
-</header>
+        <header>
+            <nav class="navigator">
+                <a href="index.html">Add</a>
+            </nav>
+        </header>
 
 <main>
+        <div id="form-title-container">
+            <h1>List of games scheduleds</h1>
+        </div>
 
-    <div id="Titulo">
+        <div id="form-container">
+            <div id="filters-container">
+            <div class="filtro">
+        <label>genres</label>
+        <select id="filtro-genero">
+        </select>
+    </div>
 
-    <h1>List of games scheduleds</h1>
+    <div class="filtro">
+        <label>tags</label>
+        <select id="filtro-tags">
+        </select>
+    </div>
 
-    <div>
+    <div class="filtro">
+        <label>platform</label>
+        <select id="filtro-plataforma">
+            <option value="">Todas</option>
+            <option value="Steam">Steam</option>
+            <option value="EpicGames">Epic Games Store</option> 
+            <option value="GOGcom">GOG.com</option>
+            <option value="Nuuvem">Nuuvem</option>
+        </select>
+    </div>
 
+    <div class="filtro">
+        <label>hype stars</label>
+        <select id="filtro-hype">
+            <option value="">Todos</option>
+            <option value="0">0 (Sem Hype)</option> <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+        </select>
+    </div>
+
+ <div class="filtro">
+    <label>already released</label>
+    <select id="filtro-lancado">
+        <option value="">Todos</option>
+        <option value="true">Sim</option>
+        <option value="false">Não</option>
+    </select>
+</div>
+
+<div class="filtro">
+    <label>Released Between:</label>
+    <div class="data-range">
+        <input type="date" id="data-inicio" placeholder="De">
+        <span> até </span>
+        <input type="date" id="data-fim" placeholder="Até">
+    </div>
+</div>
+            </div>
+        </div>
 
 <section id="filtros">
     <h3>Filters:</h3>
@@ -29,57 +82,12 @@
     <div class="filtro">
         <label>genres</label>
         <select id="filtro-genero">
-            <option value="">Todos</option>
-            <option value="Indie">Indie</option>
-<option value="Ação">Ação</option>
-<option value="Casual">Casual</option>
-<option value="Aventura">Aventura</option>
-<option value="Simulação">Simulação</option>
-<option value="RPG">RPG</option>
-<option value="Estratégia">Estratégia</option>
-<option value="Ação e Aventura">Ação e Aventura</option>
-<option value="Esporte">Esporte</option>
-<option value="Corrida">Corrida</option>
-<option value="Puzzle">Puzzle</option>
-<option value="Arcade">Arcade</option>
-<option value="Tiro (Shooter)">Tiro (Shooter)</option>
-<option value="Plataforma">Plataforma</option>
-<option value="Visual Novel">Visual Novel</option>
-<option value="Roguelike">Roguelike</option>
-<option value="Sandbox">Sandbox</option>
-<option value="Point and Click">Point and Click</option>
-<option value="Action RPG">Action RPG</option>
-<option value="Action Roguelike">Action Roguelike</option>
-<option value="Ficção Interativa">Ficção Interativa</option>
-<option value="Estratégia por Turnos">Estratégia por Turnos</option>
-<option value="Tabuleiro">Tabuleiro</option>
-<option value="Walking Simulator">Walking Simulator</option>
-<option value="Simulador de Namoro (Dating Sim)">Simulador de Namoro (Dating Sim)</option>
-<option value="JRPG">JRPG</option>
-<option value="Educação">Educação</option>
-<option value="Cartas">Cartas</option>
-<option value="Simulador de Vida">Simulador de Vida</option>
-<option value="RPG em Grupo">RPG em Grupo</option>
-<option value="RPG de Estratégia">RPG de Estratégia</option>
-<option value="Board Game">Board Game</option>
-<option value="Tower Defense">Tower Defense</option>
-<option value="RTS (Estratégia em Tempo Real)">RTS (Estratégia em Tempo Real)</option>
-<option value="Construtor de Cidades">Construtor de Cidades</option>
-<option value="Beat 'em Up">Beat 'em Up</option>
-<option value="Luta 2D">Luta 2D</option>
-<option value="Ritmo">Ritmo</option>
-<option value="Farming Sim">Farming Sim</option>
-<option value="Auto Battler">Auto Battler</option>
-<option value="Luta 3D">Luta 3D</option>
-<option value="Jogo de Palavras">Jogo de Palavras</option>
-<option value="Colony Sim">Colony Sim</option>
-<option value="MMORPG">MMORPG</option>
-<option value="Battle Royale">Battle Royale</option>
-<option value="God Game">God Game</option>
-<option value="Sobrevivência e Crafting em Mundo Aberto">Sobrevivência e Crafting em Mundo Aberto</option>
-<option value="4X">4X</option>
-<option value="MOBA">MOBA</option>
-<option value="eSports">eSports</option>
+        </select>
+    </div>
+
+    <div class="filtro">
+        <label>tags</label>
+        <select id="filtro-tags">
         </select>
     </div>
 
@@ -146,6 +154,7 @@
 
 
 <script src="ui.js"></script>
+<script type="module" src="Javascript/Filters.js"></script>
 <script type="module" src="scriptList.js"></script>
 <script type="module" src="databaseService.js"></script>
 <script type="module" src="firebaseConfig.js"></script>
