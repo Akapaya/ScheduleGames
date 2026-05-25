@@ -3,6 +3,17 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+@font-face {
+    font-family: 'poetsen_one';
+    src: url(../fonts/poetsen_one/PoetsenOne-Regular.ttf);
 }
 body {
     background-image: url(../img/Canal/a_upscayl_4x_realesrgan-x4plus.png);
@@ -12,7 +23,7 @@ body {
     margin: 0;
     width: 100%;  
     min-height: 100vh;
-    font-family: url(../fonts/poetsen_one/PoetsenOne-Regular.ttf);
+    font-family: 'poetsen_one';
 }
 
 #form-title
@@ -33,30 +44,57 @@ body {
     align-items: center;
 }
 
-#form-container
+#form-container-row-1
 {
-    width: 90vw;
-    height: 75vh;
+    height: 9vh;
+}
+
+#form-container-row-2
+{
+    height: 26vh !important;
     justify-content: center;
-    background-color: #ffe500;
-    margin-left: 5vw;
-    margin-right: 5vw;
-    margin-top: 2vh;
-    margin-bottom: 5vh;
     display: flex;
     align-content: center;
     flex-direction: row;
     flex-wrap: nowrap;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: flex-start;
+    margin-bottom: 2vh;
 }
 
-#form-item-left-container
+#form-container-row-3
 {
-    background-color: aqua;
-    width: 50%;
-    height: 40%;
-    padding-right: 1%;
+    height: 7vh;
+}
+
+#form-container-row-4
+{
+    height: 15vh;
+}
+
+#form-container
+{
+    width: 90vw;
+    max-width: 720px;
+    height: 75vh;
+    justify-content: center;
+    margin-left: 5vw;
+    margin-right: 5vw;
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+    padding-top: 2%;
+    display: flex;
+    align-content: flex-start;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+#form-item-name-container
+{
+    width: 100%;
+    height: 100%;
     display: flex;
     align-content: center;
     flex-direction: column;
@@ -65,12 +103,81 @@ body {
     align-items: center;
 }
 
+#form-item-tags-container
+{
+    width: 100%;
+    height: 100%;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+}
+
+#form-item-tag-input
+{
+    height: 60%;
+    width: 100%;
+}
+
+#form-item-left-container
+{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-content: center;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: center;
+    margin-right: 2vw;
+}
+
 #form-item-right-container
 {
-    background-color: rgb(21, 190, 111);
     width: 50%;
-    height: 40%;
-    padding-left: 1%;
+    height: 100%;
+    display: flex;
+    align-content: center;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: flex-start;
+    margin-left: 2vw;
+}
+
+#form-item-cover-game
+{
+}
+
+#form-image-cover
+{
+    height: 80%;
+    align-content: center !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+
+#form-platform-container
+{
+    height: 10%;
+}
+
+#form-item-stars
+{
+    width: 100%;
+    height: 4vh;
+    justify-content: flex-start;
+    display: flex;
+    align-content: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+#form-item-description
+{
+    width: 100%;
+    height: 60%;
 }
 <!------------->
 

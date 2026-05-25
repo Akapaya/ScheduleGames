@@ -2,7 +2,6 @@
     margin-top: 2.5vh;
     width: 100vw;
     height: 10vh;
-    background-color: #c02d2d;
     z-index: 1000;
     display: flex;
     align-content: center;
@@ -28,12 +27,38 @@
     justify-content: center;
     align-items: center;
 }
+.buttons{
+    color: black;
+    background-color: #ffe500;
+    font-size: 12px;
+    font-weight: 900;
+    border-radius: 5px;
+    height: 80%;
+    width: 100px;
+    display: flex;
+    align-content: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    border: none;
+}
+.form-container-row
+{
+    width: 100%;
+    height: 7vh;
+    justify-content: center;
+    display: flex;
+    align-content: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: flex-start;
+}
 .form-item-container
 {
-    background-color: blue;
     width: 100%;
-    height: 30%;
-    margin-top: 2%;
+    height: 100%;
     display: flex;
     align-content: center;
     flex-direction: column;
@@ -43,11 +68,70 @@
 }
 .form-item-title
 {
-    color: black;
+    color: #ffe500;
     font-size: larger;
     font-weight: 700;
 }
-.form-item
+.form-item-input
 {
+    width: 100%;
+    height: 40%;
+    border: none;
+    border-radius: 10px;
+    padding: 0 20px;
+    font-size: 28px;
+    background: #d9d9d9;
+    box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.35), 0 4px 0 rgba(0, 0, 0, 0.5);
+}
+.form-item-select
+{
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    padding: 0 20px;
+    font-size: 18px;
+    background: #d9d9d9;
+    box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.35), 0 4px 0 rgba(0, 0, 0, 0.5);
+}
+.preview-cover
+{
+    max-width: 90%;
+    max-height: 90%;
+}
+.star-icon {
+    list-style: none;
+    font-size: 2.5em;
+    cursor: pointer;
+    color: #ccc; 
+}
 
+.star-icon::before {
+    content: "\2605"; 
+}
+
+.star-icon.ativo {
+    color: #ffe500;
+}
+.star-mini {
+    color: #ffe500;
+    font-size: 14px;
+    width: 500px;
+}
+
+.star-mini.off {
+    color: #444;
+    width: 500px;
+}
+
+.stars-overlay {
+    position: relative;
+    top: 177px;
+    left: 60%;
+    background: rgba(0, 0, 0, 0.7); 
+    padding: 4px 8px;
+    border-radius: 15px;
+    display: flex;
+    gap: 2px;
+    z-index: 5;
+    pointer-events: none; 
 }

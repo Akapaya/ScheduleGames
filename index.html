@@ -18,140 +18,73 @@
         <div id="form-title-container">
             <h2 id="form-title">ADD GAME IN SCHEDULE</h2>
         </div>
+
         <div id="form-container">
-
-            <div id="form-item-left-container">
-                <div class="form-item-container">
-                    <label class="form-item-title" for="nome">NAME</label>
-                    <input class="form-item" type="text" name="nome" placeholder="Digite o nome"><br>
-                </div>
-                <div class="form-item-container">
-                    <label class="form-item-title" for="nome">NAME</label>
-                    <input class="form-item" type="text" name="nome" placeholder="Digite o nome"><br>
-                </div>
-                <div class="form-item-container">
-                    <label class="form-item-title" for="nome">NAME</label>
-                    <input class="form-item" type="text" name="nome" placeholder="Digite o nome"><br>
+            <div id="form-container-row-1" class="form-container-row">
+                <div id="form-item-name-container">
+                    <div class="form-item-container">
+                            <label class="form-item-title" for="nome">NAME</label>
+                            <input id="form-item-title-game" class="form-item-input" type="text" name="nome"><br>
+                    </div>
                 </div>
             </div>
-            
-            <div id="form-item-right-container">
-                
+            <div id="form-container-row-2" class="form-container-row">
+                    <div id="form-item-left-container">
+                        <div class="form-item-container">
+                            <label class="form-item-title" for="nome">COVER URL</label>
+                            <input id="form-item-cover-game" class="form-item-input" type="url" name="Imagem" required>
+                        </div>
+                        <div class="form-item-container">
+                            <label class="form-item-title" for="nome">RELEASE DATE</label>
+                            <input id="form-item-title-game" class="form-item-input" type="date" name="f_data" min="1989-01-03" max="2060-12-01" required>
+                        </div>
+                        <div class="form-item-container">
+                            <label class="form-item-title" for="nome">HYPE</label>
+                            <ul id="form-item-stars" class="form-item-stars">
+                                <li class="star-icon" data-avaliacao="1"></li>
+                                <li class="star-icon" data-avaliacao ="2"></li>
+                                <li class="star-icon" data-avaliacao ="3"></li>
+                                <li class="star-icon" data-avaliacao = "4"></li>
+                                <li class="star-icon" data-avaliacao = "5"></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div id="form-item-right-container">
+                        <div id="form-image-cover" class="form-item-container">
+                            <img class="preview-cover" src="img/Canal/Adesivos/Confused.png"> 
+                        </div>               
+                        <div id="form-platform-container" class="form-item-container">
+                            <label class="form-item-title" for="Baixar">PLATAFORM</label>
+                            <select class="form-item-select" name="escolha">
+                                <option value="">Select</option>
+                                <option value="Steam">Steam</option>
+                                <option value="EpicGames">Epic Games Store</option>
+                                <option value="GOGcom">GOG.com</option>
+                            </select>
+                        </div>
+                    </div>
             </div>
-        </div>
-        <form class="card">
-
-
-            
-
-            <div class="Imagem">
-            <label for="img">COVER URL</label>
-
-            <div class="Centro">    
-                <img id="preview" src="images/profile.png">
-                <input id="img" type="url" name="Imagem" placeholder="Digite um url da imagem" required>
-               
-            </div>
-            </div>
-
-            <div class="horario">
-            <label class="quebra" for="data">RELEASE DATE</label><br>
-            <input type="date" name="f_data" min="1989-01-03" max="2060-12-01" required><br>
-            </div>
-
-          <div class="generos-tags">
-            <label for="text" id="tag">TAG'S</label>
-          <ul id="listaTags"></ul>
-          <input type="text" id="inputTag" placeholder="Pressione Enter para adicionar">
-          </div>
-
-            <label for="tipo">GENRES</label>
-            <select name="tipo" id="tipo">
-                <option value="">Selecione</option>
-                <option value="Indie">Indie</option>
-<option value="Ação">Ação</option>
-<option value="Casual">Casual</option>
-<option value="Aventura">Aventura</option>
-<option value="Simulação">Simulação</option>
-<option value="RPG">RPG</option>
-<option value="Estratégia">Estratégia</option>
-<option value="Ação e Aventura">Ação e Aventura</option>
-<option value="Esporte">Esporte</option>
-<option value="Corrida">Corrida</option>
-<option value="Puzzle">Puzzle</option>
-<option value="Arcade">Arcade</option>
-<option value="Tiro (Shooter)">Tiro (Shooter)</option>
-<option value="Plataforma">Plataforma</option>
-<option value="Visual Novel">Visual Novel</option>
-<option value="Roguelike">Roguelike</option>
-<option value="Sandbox">Sandbox</option>
-<option value="Point and Click">Point and Click</option>
-<option value="Action RPG">Action RPG</option>
-<option value="Action Roguelike">Action Roguelike</option>
-<option value="Ficção Interativa">Ficção Interativa</option>
-<option value="Estratégia por Turnos">Estratégia por Turnos</option>
-<option value="Tabuleiro">Tabuleiro</option>
-<option value="Walking Simulator">Walking Simulator</option>
-<option value="Simulador de Namoro (Dating Sim)">Simulador de Namoro (Dating Sim)</option>
-<option value="JRPG">JRPG</option>
-<option value="Educação">Educação</option>
-<option value="Cartas">Cartas</option>
-<option value="Simulador de Vida">Simulador de Vida</option>
-<option value="RPG em Grupo">RPG em Grupo</option>
-<option value="RPG de Estratégia">RPG de Estratégia</option>
-<option value="Board Game">Board Game</option>
-<option value="Tower Defense">Tower Defense</option>
-<option value="RTS (Estratégia em Tempo Real)">RTS (Estratégia em Tempo Real)</option>
-<option value="Construtor de Cidades">Construtor de Cidades</option>
-<option value="Beat 'em Up">Beat 'em Up</option>
-<option value="Luta 2D">Luta 2D</option>
-<option value="Ritmo">Ritmo</option>
-<option value="Farming Sim">Farming Sim</option>
-<option value="Auto Battler">Auto Battler</option>
-<option value="Luta 3D">Luta 3D</option>
-<option value="Jogo de Palavras">Jogo de Palavras</option>
-<option value="Colony Sim">Colony Sim</option>
-<option value="MMORPG">MMORPG</option>
-<option value="Battle Royale">Battle Royale</option>
-<option value="God Game">God Game</option>
-<option value="Sobrevivência e Crafting em Mundo Aberto">Sobrevivência e Crafting em Mundo Aberto</option>
-<option value="4X">4X</option>
-<option value="MOBA">MOBA</option>
-<option value="eSports">eSports</option>
-            </select><br>
-        
-            <div class="Mae">
-            <div class="Estrela">
-            <label for="jogo">HYPE</label>
-            <ul class="avaliacao">
-                <li class="star-icon" data-avaliacao="1"></li>
-                <li class="star-icon" data-avaliacao ="2"></li>
-                <li class="star-icon" data-avaliacao ="3"></li>
-                <li class="star-icon" data-avaliacao = "4"></li>
-                <li class="star-icon" data-avaliacao = "5"></li>
-            </ul>
-            </div>
-
-            <div class="formulario">
-            <label for="Baixar">PLATAFORM</label>
-            <select name="escolha" id="escolha">
-                <option value="">Selecione</option>
-                <option value="Steam">Steam</option>
-                <option value="EpicGames">Epic Games Store</option>
-                <option value="GOGcom">GOG.com</option>
-            </select><br>
-            </div>
-            </div>
-
-            <label for="Texto">DESCRIPTION/EXTRA</label>
-            <textarea name="Texto" id="Texto"></textarea>
-
-
-            <button type="submit">ADD GAME</button>
-        </form>
-
-
+            <div id="form-container-row-3" class="form-container-row">
+                <div id="form-item-tags-container">
+                    <ul id="listaTags"></ul>
+                    <label class="form-item-title" for="nome">TAGS</label>
+                    <input id="form-item-tag-input" class="form-item-input" type="text" required><br>
+                </div>
+            </div>   
+            <div id="form-container-row-4" class="form-container-row">
+                <div class="form-item-container">
+                    <label class="form-item-title" for="nome">DESCRIPTION</label>
+                    <textarea id="form-item-description" class="form-item-input" name="Texto"></textarea>
+                </div>
+            </div>  
+            <div id="form-container-row-5" class="form-container-row">
+                <button class="buttons" type="submit">ADD GAME</button>
+            </div>  
+        </div>            
+    </div>        
+</div>
 <script src="ui.js"></script> 
+<script type="module" src="Javascript/Filters.js"></script>
 <script type="module" src="Javascript/addGame.js"></script>
 <script type="module" src="Javascript/databaseService.js"></script>
 <script type="module" src="Javascript/firebaseConfig.js"></script>
