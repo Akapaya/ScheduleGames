@@ -19,27 +19,33 @@
             <h2 id="form-title">ADD GAME IN SCHEDULE</h2>
         </div>
 
-        <div id="form-container">
+        <form id="form-container">
             <div id="form-container-row-1" class="form-container-row">
                 <div id="form-item-name-container">
                     <div class="form-item-container">
                             <label class="form-item-title" for="nome">NAME</label>
-                            <input id="form-item-title-game" class="form-item-input" type="text" name="nome"><br>
+                            <input id="nome" class="form-item-input" type="text" name="nome" required><br>
                     </div>
                 </div>
             </div>
             <div id="form-container-row-2" class="form-container-row">
                     <div id="form-item-left-container">
                         <div class="form-item-container">
-                            <label class="form-item-title" for="nome">COVER URL</label>
-                            <input id="form-item-cover-game" class="form-item-input" type="url" name="Imagem" required>
+                            <label class="form-item-title" for="img">COVER URL</label>
+                            <input id="img" class="form-item-input" type="url" name="Imagem" required>
                         </div>
                         <div class="form-item-container">
-                            <label class="form-item-title" for="nome">RELEASE DATE</label>
-                            <input id="form-item-title-game" class="form-item-input" type="date" name="f_data" min="1989-01-03" max="2060-12-01" required>
+                            <label class="form-item-title" for="data-lancamento">RELEASE DATE</label>
+                            <input id="data-lancamento" class="form-item-input" type="date" name="f_data" min="1989-01-03" max="2060-12-01" required>
                         </div>
                         <div class="form-item-container">
-                            <label class="form-item-title" for="nome">HYPE</label>
+                            <label class="form-item-title" for="tipo">GENRE</label>
+                            <select id="tipo" class="form-item-select" name="genre" required>
+                                <option value="">Select</option>
+                            </select>
+                        </div>
+                        <div class="form-item-container">
+                            <label class="form-item-title" for="form-item-stars">HYPE</label>
                             <ul id="form-item-stars" class="form-item-stars">
                                 <li class="star-icon" data-avaliacao="1"></li>
                                 <li class="star-icon" data-avaliacao ="2"></li>
@@ -51,11 +57,11 @@
                     </div>
                     <div id="form-item-right-container">
                         <div id="form-image-cover" class="form-item-container">
-                            <img class="preview-cover" src="img/Canal/Adesivos/Confused.png"> 
+                            <img id="preview" class="preview-cover" src="img/Canal/Adesivos/Confused.png" alt="Pré-visualização da capa">
                         </div>               
                         <div id="form-platform-container" class="form-item-container">
-                            <label class="form-item-title" for="Baixar">PLATAFORM</label>
-                            <select class="form-item-select" name="escolha">
+                            <label class="form-item-title" for="escolha">PLATFORM</label>
+                            <select id="escolha" class="form-item-select" name="escolha" required>
                                 <option value="">Select</option>
                                 <option value="Steam">Steam</option>
                                 <option value="EpicGames">Epic Games Store</option>
@@ -67,27 +73,28 @@
             <div id="form-container-row-3" class="form-container-row">
                 <div id="form-item-tags-container">
                     <ul id="listaTags"></ul>
-                    <label class="form-item-title" for="nome">TAGS</label>
-                    <input id="form-item-tag-input" class="form-item-input" type="text" required><br>
+                    <label class="form-item-title" for="inputTag">TAGS</label>
+                    <div class="tag-picker">
+                        <input id="inputTag" class="form-item-input" type="text" list="tag-suggestions" autocomplete="off" placeholder="Type to search tags" aria-describedby="tag-help">
+                        <button id="adicionar-tag" class="buttons" type="button">ADD TAG</button>
+                    </div>
+                    <datalist id="tag-suggestions"></datalist>
+                    <small id="tag-help">Choose a tag from the suggestions and add it. Custom tags are not accepted.</small>
                 </div>
             </div>   
             <div id="form-container-row-4" class="form-container-row">
                 <div class="form-item-container">
-                    <label class="form-item-title" for="nome">DESCRIPTION</label>
-                    <textarea id="form-item-description" class="form-item-input" name="Texto"></textarea>
+                    <label class="form-item-title" for="Texto">DESCRIPTION</label>
+                    <textarea id="Texto" class="form-item-input" name="Texto"></textarea>
                 </div>
             </div>  
             <div id="form-container-row-5" class="form-container-row">
                 <button class="buttons" type="submit">ADD GAME</button>
             </div>  
-        </div>            
-    </div>        
-</div>
-<script src="ui.js"></script> 
+        </form>
+    <script src="Javascript/ui.js"></script>
 <script type="module" src="Javascript/Filters.js"></script>
 <script type="module" src="Javascript/addGame.js"></script>
-<script type="module" src="Javascript/databaseService.js"></script>
-<script type="module" src="Javascript/firebaseConfig.js"></script>
 
     </main>
 

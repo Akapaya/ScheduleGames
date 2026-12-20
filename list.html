@@ -2,14 +2,11 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Lista de Jogos</title>
+    <title>List of games</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <link rel="stylesheet" href="style/list.css">
     <link rel="stylesheet" href="style/classes.css">
 </head>
-<style>
-  select {width: 20em;}
-</style>
 <body>
         <header>
             <nav class="navigator">
@@ -19,149 +16,144 @@
 
 <main>
         <div id="form-title-container">
-            <h1>List of games scheduleds</h1>
+            <h1>List of games</h1>
         </div>
 
-        <div id="form-container">
-            <div id="filters-container">
-            <div class="filtro">
-        <label>genres</label>
-        <select id="filtro-genero" multiple multiselect-hide-x="true">
-        </select>
-    </div>
+        <div class="list-toolbar">
+            <button id="abrir-filtros" type="button" aria-haspopup="dialog" aria-controls="filters-dialog">Filtros</button>
+        </div>
 
-    <div class="filtro">
-        <label>tags</label>
-        <select id="filtro-tags" multiple multiselect-hide-x="true">
-        </select>
-    </div>
-
-    <div class="filtro">
-        <label>platform</label>
-        <select id="filtro-plataforma">
-            <option value="">Todas</option>
-            <option value="Steam">Steam</option>
-            <option value="EpicGames">Epic Games Store</option> 
-            <option value="GOGcom">GOG.com</option>
-            <option value="Nuuvem">Nuuvem</option>
-        </select>
-    </div>
-
-    <div class="filtro">
-        <label>hype stars</label>
-        <select id="filtro-hype">
-            <option value="">Todos</option>
-            <option value="0">0 (Sem Hype)</option> <option value="1">1</option>
-            <option value="2">2</option>
-            <option value="3">3</option>
-            <option value="4">4</option>
-            <option value="5">5</option>
-        </select>
-    </div>
-
- <div class="filtro">
-    <label>already released</label>
-    <select id="filtro-lancado">
-        <option value="">Todos</option>
-        <option value="true">Sim</option>
-        <option value="false">Não</option>
-    </select>
-</div>
-
-<div class="filtro">
-    <label>Released Between:</label>
-    <div class="data-range">
-        <input type="date" id="data-inicio" placeholder="De">
-        <span> até </span>
-        <input type="date" id="data-fim" placeholder="Até">
-    </div>
-</div>
+        <dialog id="filters-dialog" class="filter-dialog" aria-labelledby="form-filter-title">
+            <div class="filter-dialog-header">
+                <h2 id="form-filter-title">Filtros</h2>
+                <button id="fechar-filtros" type="button" aria-label="Fechar filtros">Fechar</button>
             </div>
-        </div>
+            <div class="filters-grid">
+                <div class="form-filter-container">
+                    <label for="filtro-genero">Gêneros</label>
+                    <select id="filtro-genero" multiple multiselect-hide-x="true"></select>
+                </div>
+                <div class="form-filter-container">
+                    <label for="filtro-tags">Tags</label>
+                    <select id="filtro-tags" multiple multiselect-hide-x="true"></select>
+                </div>
+                <div class="form-filter-container">
+                    <label for="filtro-plataforma">Plataforma</label>
+                    <select id="filtro-plataforma" multiple multiselect-hide-x="true">
+                        <option value="Steam">Steam</option>
+                        <option value="EpicGames">Epic Games Store</option>
+                        <option value="GOGcom">GOG.com</option>
+                        <option value="Nuuvem">Nuuvem</option>
+                    </select>
+                </div>
+                <div class="form-filter-container">
+                    <label for="filtro-hype">Hype stars</label>
+                    <select id="filtro-hype" multiple multiselect-hide-x="true">
+                        <option value="0">0 (Sem Hype)</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
+                <div class="form-filter-container">
+                    <label for="filtro-lancado">Já lançado</label>
+                    <select id="filtro-lancado" multiple multiselect-hide-x="true">
+                        <option value="true">Sim</option>
+                        <option value="false">Não</option>
+                    </select>
+                </div>
+                <div class="form-filter-container date-filter">
+                    <label for="data-inicio">Lançamento entre</label>
+                    <div class="form-data-range">
+                        <input class="form-item-select" type="date" id="data-inicio" aria-label="Data inicial">
+                        <span>até</span>
+                        <input class="form-item-select" type="date" id="data-fim" aria-label="Data final">
+                    </div>
+                </div>
+            </div>
+        </dialog>
 
-<section id="filtros">
-    <h3>Filters:</h3>
-
-    <div class="filtro">
-        <label>genres</label>
-        <select id="filtro-genero">
-        </select>
-    </div>
-
-    <div class="filtro">
-        <label>tags</label>
-        <select id="filtro-tags">
-        </select>
-    </div>
-
-    <div class="filtro">
-        <label>platform</label>
-        <select id="filtro-plataforma">
-            <option value="">Todas</option>
-            <option value="Steam">Steam</option>
-            <option value="EpicGames">Epic Games Store</option> 
-            <option value="GOGcom">GOG.com</option>
-            <option value="Nuuvem">Nuuvem</option>
-        </select>
-    </div>
-
-    <div class="filtro">
-        <label>hype stars</label>
-        <select id="filtro-hype">
-            <option value="">Todos</option>
-            <option value="0">0 (Sem Hype)</option> <option value="1">1</option>
-            <option value="2">2</option>
-            <option value="3">3</option>
-            <option value="4">4</option>
-            <option value="5">5</option>
-        </select>
-    </div>
-
- <div class="filtro">
-    <label>already released</label>
-    <select id="filtro-lancado">
-        <option value="">Todos</option>
-        <option value="true">Sim</option>
-        <option value="false">Não</option>
-    </select>
-</div>
-
-<div class="filtro">
-    <label>Released Between:</label>
-    <div class="data-range">
-        <input type="date" id="data-inicio" placeholder="De">
-        <span> até </span>
-        <input type="date" id="data-fim" placeholder="Até">
-    </div>
-</div>
-
-
-</section>
-
-    <section id="lista-jogos"></section>
+        <section id="lista-jogos" aria-live="polite"></section>
 
    <dialog id="modal">
-      <div class="modal-content">
+            <div class="modal-content">
         <button id="fechar">X</button>
-        <h2 id="modal-titulo"></h2> 
-        <img id="modal-imagem" src="" alt="Capa do jogo" style="width:100%; max-height:300px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
-        <div id="modal-stars" class="stars-overlay"></div> <img id="modal-imagem" src="" alt="Capa do jogo" style="width:100%; max-height:300px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
-    </div>
-        <p><strong>Gênero:</strong> <span id="modal-genero"></span></p>
-        <p><strong>Tags:</strong>  <span id="modal-tags"></span> </p>
-        <p><strong>Plataforma:</strong> <span id="modal-plataforma"></span></p>
-        <hr>
-        <p id="modal-descricao">Lorem ipsum...</p>
-        </div>
+                <h2 id="modal-titulo"></h2>
+                <div id="modal-view">
+                    <img id="modal-imagem" src="" alt="Capa do jogo">
+                    <div id="modal-stars" class="stars-overlay"></div>
+                    <p><strong>Gênero:</strong> <span id="modal-genero"></span></p>
+                    <p><strong>Tags:</strong> <span id="modal-tags"></span></p>
+                    <p><strong>Plataforma:</strong> <span id="modal-plataforma"></span></p>
+                    <p><strong>Lançamento:</strong> <span id="modal-data-lancamento"></span></p>
+                    <hr>
+                    <p id="modal-descricao">Sem descrição disponível.</p>
+                    <div class="modal-actions">
+                        <button id="editar-jogo" type="button">Editar jogo</button>
+                        <button id="excluir-jogo" type="button">Excluir jogo</button>
+                    </div>
+                </div>
+                <form id="form-editar-jogo" hidden>
+                    <label for="editar-nome">Nome</label>
+                    <input id="editar-nome" type="text" required>
+
+                    <label for="editar-imagem">URL da capa</label>
+                    <input id="editar-imagem" type="url" required>
+
+                    <label for="editar-data-lancamento">Data de lançamento</label>
+                    <input id="editar-data-lancamento" type="date" required>
+
+                    <label for="editar-genero">Gênero</label>
+                    <select id="editar-genero" required>
+                        <option value="">Selecione</option>
+                    </select>
+
+                    <label for="editar-tags">Tags (separadas por vírgula)</label>
+                    <input id="editar-tags" type="text">
+                    <div class="edit-tag-picker">
+                        <select id="editar-tag-opcao">
+                            <option value="">Selecionar uma tag</option>
+                        </select>
+                        <button id="adicionar-tag-edicao" type="button">Adicionar tag</button>
+                    </div>
+
+                    <label for="editar-plataforma">Plataforma</label>
+                    <select id="editar-plataforma" required>
+                        <option value="">Selecione</option>
+                        <option value="Steam">Steam</option>
+                        <option value="EpicGames">Epic Games Store</option>
+                        <option value="GOGcom">GOG.com</option>
+                        <option value="Nuuvem">Nuuvem</option>
+                    </select>
+
+                    <label for="editar-hype">Estrelas de hype</label>
+                    <select id="editar-hype" required>
+                        <option value="0">0 (Sem hype)</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+
+                    <label for="editar-descricao">Descrição</label>
+                    <textarea id="editar-descricao" rows="5"></textarea>
+
+                    <div class="modal-actions">
+                        <button id="salvar-edicao" type="submit">Salvar alterações</button>
+                        <button id="cancelar-edicao" type="button">Cancelar</button>
+                    </div>
+                </form>
+            </div>
   </dialog>
 
 
-<script src="ui.js"></script>
+<script src="Javascript/ui.js"></script>
 <script type="module" src="Javascript/Filters.js"></script>
-<script src="Javascript/multiselect-dropdown.js" ></script>
-<script type="module" src="scriptList.js"></script>
-<script type="module" src="databaseService.js"></script>
-<script type="module" src="firebaseConfig.js"></script>
+<script src="Javascript/multiselect-dropdown.js"></script>
+<script type="module" src="Javascript/GameListUI.js"></script>
 </main>
 
 </body>

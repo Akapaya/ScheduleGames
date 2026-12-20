@@ -64,19 +64,23 @@ body {
 
 #form-container-row-3
 {
-    height: 7vh;
+    height: auto;
+    min-height: 0;
+    margin-bottom: 12px;
 }
 
 #form-container-row-4
 {
-    height: 15vh;
+    height: auto;
+    min-height: 0;
 }
 
 #form-container
 {
     width: 90vw;
     max-width: 720px;
-    height: 75vh;
+    min-height: 75vh;
+    height: auto;
     justify-content: center;
     margin-left: 5vw;
     margin-right: 5vw;
@@ -106,9 +110,107 @@ body {
 #form-item-tags-container
 {
     width: 100%;
-    height: 100%;
+    min-height: 0;
+    gap: 8px;
     justify-content: flex-start !important;
-    align-items: flex-start !important;
+    align-items: stretch !important;
+}
+
+#listaTags {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    list-style: none;
+}
+
+#listaTags:empty,
+datalist {
+    display: none;
+}
+
+.tag-item {
+    display: inline-flex;
+    max-width: 100%;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 8px;
+    border: 1px solid #ffe500;
+    border-radius: 5px;
+    color: #17191c;
+    background: #f4f1e8;
+    font-size: 14px;
+}
+
+.tag-item span {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.tag-item button {
+    display: inline-flex;
+    flex: 0 0 24px;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    min-width: 24px;
+    height: 24px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    color: #17191c;
+    background: transparent;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#form-item-tags-container .form-item-input {
+    height: 40px;
+    font-size: 16px;
+}
+
+.tag-picker {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.tag-picker .form-item-input {
+    min-width: 0;
+    flex: 1;
+}
+
+.tag-picker .buttons {
+    min-height: 40px;
+    height: auto;
+    flex: 0 0 110px;
+}
+
+#tag-help {
+    color: #d0d0d0;
+    font-size: 13px;
+}
+
+#form-container-row-4 > .form-item-container {
+    height: auto;
+    justify-content: flex-start;
+    gap: 8px;
+}
+
+#Texto {
+    display: block;
+    height: 120px;
+    min-height: 100px;
+    padding: 10px 14px;
+    font-size: 16px;
+    resize: vertical;
 }
 
 #form-item-tag-input

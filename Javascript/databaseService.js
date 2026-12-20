@@ -1,5 +1,5 @@
 import { database } from "./firebaseConfig.js";
-import { ref, push, set, onValue } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
+import { ref, push, set, update, remove, onValue } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
 
 export function addGame(gameData) {
 
@@ -11,23 +11,28 @@ export function addGame(gameData) {
     });
 }
 
-export function listenGames(callback) {
+export function updateGame(id, gameData) {
+    return update(ref(database, `games/${id}`), gameData);
+}
+
+export function deleteGame(id) {
+    return remove(ref(database, `games/${id}`));
+}
+
+export function listenGames(callback, onError = () => {}) {
 
     const jogosRef = ref(database, "games");
 
-    onValue(jogosRef, (snapshot) => {
+    return onValue(jogosRef, (snapshot) => {
+        const dados = snapshot.exists() ? snapshot.val() : {};
+        const jogos = Object.keys(dados).map(id => ({
+            id,
+            ...dados[id]
+        }));
 
-        if(snapshot.exists()){
-
-            const dados = snapshot.val();
-
-            const jogos = Object.keys(dados).map(id => ({
-                id,
-                ...dados[id]
-            }));
-
-            callback(jogos);
-        }
-
+        callback(jogos);
+    }, error => {
+        console.error("Erro ao carregar jogos do banco:", error);
+        onError(error);
     });
 }
